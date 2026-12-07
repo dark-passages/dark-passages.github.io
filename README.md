@@ -15,3 +15,9 @@ The smartest note taking app for Clue you will ever find.
 https://dark-passages.github.io/Sherlock/
 
 Logic puzzle
+
+
+# Aligna
+https://dark-passages.github.io/Aligna/
+
+BPMN, DMN, and DRD modeling workbench with process variable definitions, automated variable mapping, JUEL validation, and execution simulation.
