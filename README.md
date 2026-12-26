@@ -23,3 +23,4 @@ Logic puzzle
 # Toolpath-Studio
 https://dark-passages.github.io/Toolpath-Studio/
 
+A browser-based CNC, laser, and pen-plotting CAM studio for multiple machines with SVG/DXF import, path grouping and diagnostics, automatic feeds and speeds calculation, per-path outline/hatch/grayscale controls, and real-time toolpath simulation.
