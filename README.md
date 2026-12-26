@@ -19,3 +19,7 @@ A single-player 1940s film noir detective game with a deterministic seed-based c
 https://dark-passages.github.io/Sherlock/
 
 Logic puzzle
+
+# Toolpath-Studio
+https://dark-passages.github.io/Toolpath-Studio/
+
